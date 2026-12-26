@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="720" viewBox="0 0 1120 720"><defs><marker id="d" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="10" refX="3.5" refY="5" orient="auto-start-reverse"><path d="M0,0.8 L11,5 L0,9.2 L2.8,5 z" fill="#2f6fd6"/></marker><marker id="k" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="10" refX="3.5" refY="5" orient="auto-start-reverse"><path d="M0,0.8 L11,5 L0,9.2 L2.8,5 z" fill="#b8860b"/></marker><marker id="g" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="10" refX="3.5" refY="5" orient="auto-start-reverse"><path d="M0,0.8 L11,5 L0,9.2 L2.8,5 z" fill="#666666"/></marker><marker id="a" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="10" refX="3.5" refY="5" orient="auto-start-reverse"><path d="M0,0.8 L11,5 L0,9.2 L2.8,5 z" fill="#2e9e5b"/></marker></defs><rect width="1120" height="720" fill="#fff"/>
+<line x1="880" y1="20" x2="880" y2="700" stroke="#ff0000" stroke-width="1.5" stroke-dasharray="8 5"/>
+<text x="868" y="40" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="15" text-anchor="end" font-weight="bold" fill="#c00">디지털</text>
+<text x="892" y="40" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#c00">아날로그</text>
+<rect x="20" y="205" width="110" height="70" fill="#dae8fc" stroke="#000" stroke-width="1.5"/>
+<text x="75.0" y="235.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#000">USB-C</text>
+<text x="75.0" y="255.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">USB 2.0 HS</text>
+<rect x="180" y="205" width="110" height="70" fill="#ffffff" stroke="#000" stroke-width="1.5"/>
+<text x="235.0" y="235.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#000">ESD</text>
+<text x="235.0" y="255.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">USBLC6-2</text>
+<rect x="360" y="160" width="230" height="190" fill="#e1d5e7" stroke="#000" stroke-width="1.5"/>
+<text x="475.0" y="230.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#000">AT32F405RCT7-7</text>
+<text x="475.0" y="250.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">UAC2 비동기</text>
+<text x="475.0" y="270.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">볼륨 · EQ · 화면</text>
+<text x="475.0" y="290.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">216 MHz, HS PHY 내장</text>
+<text x="325" y="230" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">D+ D−</text>
+<rect x="350" y="60" width="120" height="60" fill="#fff2cc" stroke="#000" stroke-width="1.5"/>
+<text x="410.0" y="85.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#000">1.14" LCD</text>
+<text x="410.0" y="105.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">ST7789</text>
+<text x="402" y="146" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="end" font-weight="normal" fill="#000">SPI, 백라이트 PWM</text>
+<rect x="490" y="60" width="130" height="60" fill="#ffffff" stroke="#000" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="555.0" y="85.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#000">QSPI 플래시</text>
+<text x="555.0" y="105.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">선택 실장</text>
+<rect x="340" y="430" width="110" height="60" fill="#fff2cc" stroke="#000" stroke-width="1.5"/>
+<text x="395.0" y="455.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#000">버튼 4개</text>
+<text x="395.0" y="475.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">VOL± EQ MUTE</text>
+<rect x="460" y="430" width="85" height="60" fill="#ffffff" stroke="#000" stroke-width="1.5"/>
+<text x="502.5" y="455.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#000">디버그</text>
+<text x="502.5" y="475.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">SWD UART</text>
+<rect x="710" y="160" width="130" height="80" fill="#ffe6cc" stroke="#000" stroke-width="1.5"/>
+<text x="775.0" y="195.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#000">74AVC4T245</text>
+<text x="775.0" y="215.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">I2S 레벨 변환</text>
+<rect x="710" y="270" width="130" height="80" fill="#ffe6cc" stroke="#000" stroke-width="1.5"/>
+<text x="775.0" y="305.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#000">PCA9306</text>
+<text x="775.0" y="325.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">I2C 레벨 변환</text>
+<text x="650" y="177" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">BCLK, LRCK</text>
+<text x="650" y="233" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">DATA, RESET</text>
+<text x="650" y="302" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">I2C 3.3 V</text>
+<rect x="950" y="160" width="150" height="190" fill="#dae8fc" stroke="#000" stroke-width="1.5"/>
+<text x="1025.0" y="240.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#000">CS43198</text>
+<text x="1025.0" y="260.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">I2S 마스터</text>
+<text x="1025.0" y="280.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">2 Vrms 의사 차동</text>
+<text x="915" y="302" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">1.8 V</text>
+<rect x="950" y="60" width="150" height="60" fill="#fff2cc" stroke="#000" stroke-width="1.5"/>
+<text x="1025.0" y="85.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#000">오실레이터 2개</text>
+<text x="1025.0" y="105.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">24.576 / 22.5792</text>
+<rect x="950" y="410" width="150" height="60" fill="#dae8fc" stroke="#000" stroke-width="1.5"/>
+<text x="1025.0" y="435.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#000">OPA1622</text>
+<text x="1025.0" y="455.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">이득 1배</text>
+<rect x="950" y="520" width="150" height="60" fill="#ffe6cc" stroke="#000" stroke-width="1.5"/>
+<text x="1025.0" y="545.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#000">뮤트 릴레이</text>
+<text x="1025.0" y="565.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">G6K-2F-Y</text>
+<rect x="950" y="630" width="150" height="60" fill="#d5e8d4" stroke="#000" stroke-width="1.5"/>
+<text x="1025.0" y="655.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#000">3.5 mm 잭</text>
+<text x="1025.0" y="675.0" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">이어폰 · 헤드폰</text>
+<text x="760" y="432" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">AMP_EN</text>
+<text x="760" y="542" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#000">MUTE_RELAY</text>
+<path d="M140.5,240 L169.5,240" fill="none" stroke="#2f6fd6" stroke-width="1.8" marker-end="url(#d)" marker-start="url(#d)"/>
+<path d="M300.5,240 L349.5,240" fill="none" stroke="#2f6fd6" stroke-width="1.8" marker-end="url(#d)" marker-start="url(#d)"/>
+<path d="M410,159.25 L410,130.5" fill="none" stroke="#2f6fd6" stroke-width="1.8" marker-end="url(#d)"/>
+<path d="M555,149.5 L555,130.5" fill="none" stroke="#2f6fd6" stroke-width="1.8" marker-end="url(#d)" marker-start="url(#d)"/>
+<path d="M395,429.25 L395,360.5" fill="none" stroke="#666666" stroke-width="1.8" marker-end="url(#g)"/>
+<path d="M502.5,419.5 L502.5,360.5" fill="none" stroke="#666666" stroke-width="1.8" marker-end="url(#g)" marker-start="url(#g)"/>
+<path d="M709.25,185 L600.5,185" fill="none" stroke="#b8860b" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M590.75,215 L699.5,215" fill="none" stroke="#2f6fd6" stroke-width="1.8" marker-end="url(#d)"/>
+<path d="M600.5,310 L699.5,310" fill="none" stroke="#2f6fd6" stroke-width="1.8" marker-end="url(#d)" marker-start="url(#d)"/>
+<path d="M949.25,185 L850.5,185" fill="none" stroke="#b8860b" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M840.75,215 L939.5,215" fill="none" stroke="#2f6fd6" stroke-width="1.8" marker-end="url(#d)"/>
+<path d="M850.5,310 L939.5,310" fill="none" stroke="#2f6fd6" stroke-width="1.8" marker-end="url(#d)" marker-start="url(#d)"/>
+<path d="M1025,120.75 L1025,149.5" fill="none" stroke="#b8860b" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M1025,350.75 L1025,399.5" fill="none" stroke="#2e9e5b" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M1025,470.75 L1025,509.5" fill="none" stroke="#2e9e5b" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M1025,580.75 L1025,619.5" fill="none" stroke="#2e9e5b" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M576,350.75 L576,431 Q576,440 585,440 L939.5,440" fill="none" stroke="#666666" stroke-width="1.8" marker-end="url(#g)"/>
+<path d="M560,350.75 L560,541 Q560,550 569,550 L939.5,550" fill="none" stroke="#666666" stroke-width="1.8" marker-end="url(#g)"/>
+<path d="M24,600 L46,600" fill="none" stroke="#2f6fd6" stroke-width="1.8" stroke-linecap="round" marker-end="url(#d)"/>
+<text x="62" y="604.5" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="13" text-anchor="start" fill="#444">디지털 신호</text>
+<path d="M24,622 L46,622" fill="none" stroke="#b8860b" stroke-width="1.8" stroke-linecap="round" marker-end="url(#k)"/>
+<text x="62" y="626.5" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="13" text-anchor="start" fill="#444">클럭 (DAC 가 마스터)</text>
+<path d="M24,644 L46,644" fill="none" stroke="#666666" stroke-width="1.8" stroke-linecap="round" marker-end="url(#g)"/>
+<text x="62" y="648.5" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="13" text-anchor="start" fill="#444">제어 · 디버그</text>
+<path d="M24,666 L46,666" fill="none" stroke="#2e9e5b" stroke-width="1.8" stroke-linecap="round" marker-end="url(#a)"/>
+<text x="62" y="670.5" font-family="Helvetica, Arial, 'Noto Sans CJK KR', sans-serif" font-size="13" text-anchor="start" fill="#444">아날로그</text>
+</svg>
