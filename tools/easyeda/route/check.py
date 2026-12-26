@@ -120,7 +120,7 @@ for n,l,x1,y1,x2,y2,w in R['segs']:
     if h==v: continue
     for p in byp.get(n,[]):
         A=rt.pin_axis(p)
-        if not A or l not in p.L or n=='INV_SW': continue   # INV_SW 는 전류가 커서 두 핀(13, 14)을 넓은 선으로 덮는다
+        if not A or l not in p.L: continue
         c,k,o,oc,ok=(y1-p.y,p.hh,sorted((x1,x2)),p.x,p.hw) if h else (x1-p.x,p.hw,sorted((y1,y2)),p.y,p.hh)
         if abs(c)<k+w/2-.005 and min(o[1],oc+ok)-max(o[0],oc-ok)>.02 and (A!=(1 if h else 2) or abs(c)>.032): side.add((p.name,n,round(w,2)))
 EP={'U2.41':(3.6,3.6),'U3.11':(1.65,2.4),'U4.25':(2.7,2.7),'U5.9':(1.88,1.57),'U6.9':(1.88,1.57),'U13.9':(3.4,4.3)}   # 방열 패드 몸통(가, 세). U3 은 위아래 가는 다리를 뺀 크기
@@ -144,6 +144,20 @@ for k,L in _E.items():
 for z in _S:
     d=math.hypot(z[2]-z[4],z[3]-z[5])
     if d<.35 and all((z[0],z[1],round(z[a],2),round(z[a+1],2)) in rc for a in(2,4)): step.append((z[0],z[1],round(z[2],2),round(z[3],2),'길이',round(d,2)))
+# 핀마다 넷이 회로도(build/netlist.json)와 같은가. PCB 에서 넷이 지워지거나 바뀌면 간격 검사와 DRC 로는 안 잡힌다. 이름이 $ 로 시작하는 넷은 묶음으로 비교한다
+_N={q:n for n,L in json.load(open(rt.B+'netlist.json')).items() for q in L if len(L)>1}; _g=_c.defaultdict(set)
+for p in P:
+    if p.ref!='MH': _g[p.net or ''].add(p.name)
+_w=_c.defaultdict(set)
+for q,n in _N.items(): _w[n].add(q)
+netbad=[]
+for p in P:
+    if p.ref=='MH': continue
+    n=_N.get(p.name)
+    if n is None: ok=not p.net or len(_g[p.net])==1
+    elif n.startswith('$'): ok=bool(p.net) and _g[p.net]==_w[n]
+    else: ok=p.net==n
+    if not ok: netbad.append((p.name,'회로도',n or '(없음)','PCB',p.net or '(비었음)'))
 if __name__=='__main__':
     print('간격 위반',len(bad)); [print('  ',*b) for b in sorted(bad,key=str)[:40]]
     print('끊긴 넷',len(opens)); [print('  ',*b) for b in opens[:40]]
@@ -152,3 +166,4 @@ if __name__=='__main__':
     print('핀 옆구리·가장자리',len(side)); [print('  ',*b) for b in sorted(side)]
     print('패드 몸통을 벗어난 방열 비아',len(epv)); [print('  ',*b) for b in sorted(epv)]
     print('짧은 직각 계단',len(step),'직각 모서리',len(rc)); [print('  ',*b) for b in sorted(step)]
+    print('회로도와 넷이 다른 핀',len(netbad)); [print('  ',*b) for b in sorted(set(netbad))[:40]]

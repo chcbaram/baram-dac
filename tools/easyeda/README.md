@@ -10,6 +10,7 @@
 4. `nets.js` -> `python3 check_netlist.py`(EasyEDA 넷리스트를 설계, 핀 배정표, 데이터시트 연결과 대조), `erc.js`(회로도 DRC).
 
 - 새 부품은 `python3 setup/geo.py C번호` -> `build/geo_read.js` invoke -> `python3 setup/geo.py merge` 로 핀 좌표를 읽는다.
+- 배선을 사용자가 EasyEDA 에서 고쳤으면: `route/export.js` invoke -> `route/readback.py` -> `route/check.py build/routes_board.json`(회로도와 넷이 다른 핀도 본다. 고치는 중에 U4 13번 핀의 넷이 지워진 적이 있다) -> `route/adopt.py` 로 그 상태를 기준으로 삼는다. 동박을 다시 채운 뒤 `route/power.py` 로 실제 동박의 연결과 전원 저항을 본다.
 - `jlc.py` : JLCPCB 재고와 가격. `ids.json` : 문서 UUID.
 
 ## PCB (`pcb/`)
