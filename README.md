@@ -4,7 +4,7 @@
 
 <img src="docs/images/board-3d.png" width="760" alt="BARAM-DAC R1.0 3D 모습. 왼쪽 BOOT·RESET 버튼, USB-C 와 디버그 커넥터, 아래 버튼 4개, 오른쪽 3.5 mm 잭">
 
-> **현재 상태:** 회로도, 부품 배치, 배선까지 했습니다. 제작과 펌웨어는 아직입니다. 아래 출력과 잡음은 계산값이며 측정한 값이 아닙니다.
+> **현재 상태:** 하드웨어 R1.0 설계와 생산 파일까지 끝났습니다. 아직 제작해서 동작을 확인하지 않았고, 펌웨어도 없습니다. 아래 출력과 잡음은 계산값이며 측정한 값이 아닙니다.
 
 ## 프로젝트 개요
 
@@ -72,11 +72,30 @@ MCU 핀 배정은 [핀 배정표](docs/handoff/pinmap.md) 에 있습니다. 그 
 
 GND 는 디지털과 아날로그로 나누지 않고 L2 한 면을 같이 씁니다. 선 폭과 층별 쓰임은 [결정과 이유](docs/changes.md) 의 '배선'에 있습니다.
 
+## 생산 파일
+
+[`hardware/production`](hardware/production) 에 JLCPCB 주문용 거버, BOM, 부품 좌표(CPL)가 있습니다. 부품은 65종 172개이고 모두 윗면입니다. LCD 는 따로 삽니다.
+
+| 주문 옵션 | 고를 값 |
+|---|---|
+| Layers / 두께 | 4층, 1.6 mm |
+| **Specify Stackup** | **Yes, JLC04161H-7628** (USB 90 옴 배선 폭이 이 적층 기준) |
+| 구리 두께 | 바깥 1 oz, 안쪽 0.5 oz (기본값) |
+| 표면 처리와 색 | ENIG + 초록색 권장 (DAC 의 핀 간격이 0.4 mm). 파란색은 Economic 조립에서 무연 HASL 만 됨 |
+| Via Covering | Plugged |
+| 비아 | 0.2/0.45, 0.3/0.6 mm 관통. 비아 크기 옵션은 기본값 |
+| 조립 | Economic, Top Side, Confirm Parts Placement = Yes |
+
+- 거버를 따로 그려 넷 116개의 연결과 단락을 검사했습니다. 실물 검증은 아직입니다.
+- 주문할 때 미리보기에서 부품 방향을 확인합니다.
+- 전원부 실드 캔은 BOM 에 없습니다. 첫 보드에는 달지 않습니다.
+
 ## 폴더
 
 | 위치 | 내용 |
 |---|---|
 | [`hardware/BARAM-DAC`](hardware/BARAM-DAC) | EasyEDA Pro 프로젝트 (회로도 4페이지, PCB) |
+| [`hardware/production`](hardware/production) | 거버, BOM, CPL |
 | [`docs/STATUS.md`](docs/STATUS.md) | 진행 상태, 남은 일 |
 | [`docs/changes.md`](docs/changes.md) | 설계 결정과 이유, JLCPCB 기준 대조 |
 | [`docs/handoff`](docs/handoff/design.md) | 처음 기획·설계 문서 |

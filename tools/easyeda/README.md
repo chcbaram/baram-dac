@@ -10,7 +10,6 @@
 4. `nets.js` -> `python3 check_netlist.py`(EasyEDA 넷리스트를 설계, 핀 배정표, 데이터시트 연결과 대조), `erc.js`(회로도 DRC).
 
 - 새 부품은 `python3 setup/geo.py C번호` -> `build/geo_read.js` invoke -> `python3 setup/geo.py merge` 로 핀 좌표를 읽는다.
-- 배선을 사용자가 EasyEDA 에서 고쳤으면: `route/export.js` invoke -> `route/readback.py` -> `route/check.py build/routes_board.json`(회로도와 넷이 다른 핀도 본다. 고치는 중에 U4 13번 핀의 넷이 지워진 적이 있다) -> `route/adopt.py` 로 그 상태를 기준으로 삼는다. 동박을 다시 채운 뒤 `route/power.py` 로 실제 동박의 연결과 전원 저항을 본다.
 - `jlc.py` : JLCPCB 재고와 가격. `ids.json` : 문서 UUID.
 
 ## PCB (`pcb/`)
@@ -33,7 +32,15 @@
 5. invoke `build/route_dry.js`(바뀔 것만 보기) -> `build/route_apply.js` -> `build/route_pour.js` -> `pcb/drc.js`. 전에 넣은 것과 달라진 선만 바꾸고, 사용자가 그린 선(`userOwn`)은 두고 알려 준다.
 6. `route/export.js` 를 다시 invoke -> `python3 route/readback.py; python3 route/check.py build/routes_board.json` (보드에서 다시 읽어 검사) -> `python3 route/poured.py <폴더>` (비아가 면에 닿는지, 떠 있는 조각, 층 그림) -> `python3 route/layers.py <폴더>` (`docs/images/layers.png`).
 
+배선을 사용자가 EasyEDA 에서 고쳤으면: `route/export.js` invoke -> `route/readback.py` -> `route/check.py build/routes_board.json`(회로도와 넷이 다른 핀도 본다. 고치는 중에 U4 13번 핀의 넷이 지워진 적이 있다) -> `route/adopt.py` 로 그 상태를 기준으로 삼는다. 동박을 다시 채운 뒤 `route/power.py` 로 실제 동박의 연결과 전원 저항을 본다.
+
 `python3 route/view.py <routes.json> <그림.png> x0 y0 x1 y1 [배율] [층]` 은 일부를 크게 그린다.
+
+## 생산 파일
+
+1. `pcb/production.js` invoke (원본을 `build/prod/` 에 저장).
+2. `python3 pcb/production.py build/prod` -> `hardware/production/` 에 거버 zip, BOM, CPL. EasyEDA 가 비아 구멍을 두 파일에 두 번 넣으므로 하나를 부품 구멍만 있는 것으로 바꾼다.
+3. `python3 pcb/gerber_check.py ../../hardware/production/Gerber_BARAM-DAC_R1.0.zip <그림 폴더>` : 거버를 따로 그려 넷 연결·단락, 구멍, 외곽, 마스크, 페이스트를 보드와 대조. 먼저 `route/export.js`, `route/readback.py` 로 보드를 읽어 둔다.
 
 ## 그 밖
 
