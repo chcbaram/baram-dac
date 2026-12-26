@@ -10,6 +10,7 @@ const set=(a,b,v)=>{const i=ix(a),j=ix(b);if(i<0||j<0)throw new Error(a+'/'+b);T
 sp.row.slice(0,-1).forEach(n=>set('Hole',n,0.2));
 // 관통 패드: JLCPCB 는 패드 구멍에서 배선까지 최소 0.28(권장 0.35). 패드 테두리에 0.2 를 더해 지킨다
 ['Track','Via','Fill Region/Teardrop','Copper/Plane Zone'].forEach(n=>set('TH Pad',n,0.2));
+set('Via','Copper/Plane Zone',0.2);   // 비아 둘레 구멍을 줄여 L2, L3 면이 덜 끊기게
 c.Spacing['Other Spacing'].otherClearance.form.hole2Hole=0.45;
 Object.assign(ph['Via Size'].viaSize.form,{viaOuterdiameterMin:0.45,viaInnerdiameterMin:0.2,viaOuterdiameterDefault:0.6,viaInnerdiameterDefault:0.3});
 try{o.write=await eda.pcb_Drc.overwriteCurrentRuleConfiguration(c)}catch(e){o.write='ERR '+(e.message||e)}

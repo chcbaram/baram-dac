@@ -2,16 +2,16 @@
 
 이어폰에서 잡음이 들리지 않는 것을 목표로 만드는 USB DAC 겸 이어폰·헤드폰 앰프입니다. PC 나 Mac 에 USB-C 로 연결하고, 책상 위에서 버튼과 작은 LCD 로 조작합니다.
 
-<img src="docs/images/board-3d.png" width="760" alt="BARAM-DAC R1.0 배치 3D 모습. 왼쪽 BOOT·RESET 버튼, USB-C 와 디버그 커넥터, 아래 버튼 4개, 오른쪽 3.5 mm 잭">
+<img src="docs/images/board-3d.png" width="760" alt="BARAM-DAC R1.0 3D 모습. 왼쪽 BOOT·RESET 버튼, USB-C 와 디버그 커넥터, 아래 버튼 4개, 오른쪽 3.5 mm 잭">
 
-> **현재 상태:** 회로도와 부품 배치까지 했습니다. 배선, 제작, 펌웨어는 아직입니다. 아래 출력과 잡음은 계산값이며 측정한 값이 아닙니다.
+> **현재 상태:** 회로도, 부품 배치, 배선까지 했습니다. 제작과 펌웨어는 아직입니다. 아래 출력과 잡음은 계산값이며 측정한 값이 아닙니다.
 
 ## 프로젝트 개요
 
 - **USB 부터 앰프까지 한 보드에 있습니다.** USB High-Speed PHY 가 들어 있는 MCU 하나로 USB 오디오(UAC2), EQ, 화면을 처리합니다. 외부 USB 칩이 없습니다.
 - **잡음을 줄이는 데 맞춘 설계입니다.** 스위칭 전원은 LC 필터와 저잡음 LDO 로 두 번 거르고, 클럭은 DAC 옆 오실레이터에서 만듭니다. 아날로그 신호 경로에는 0.1 % 박막 저항과 C0G 커패시터만 씁니다.
 - **펌웨어는 FreeRTOS 로 만들 예정입니다.** 첫 버전은 재생, 볼륨, 음소거, EQ 프리셋, 상태 화면입니다.
-- **AI 와 함께 설계했습니다.** Claude Code 를 EasyEDA Pro 에 연결해 회로도, 배치, 검사를 진행했습니다. 그때 쓴 스크립트가 [`tools/easyeda`](tools/easyeda/README.md) 에 있습니다.
+- **AI 와 함께 설계했습니다.** Claude Code 를 EasyEDA Pro 에 연결해 회로도, 배치, 배선, 검사를 진행했습니다. 그때 쓴 스크립트가 [`tools/easyeda`](tools/easyeda/README.md) 에 있습니다.
 - **JLCPCB 조립을 기준으로 했습니다.** 부품은 JLCPCB 재고품이고 윗면에만 있습니다. LCD 는 따로 삽니다.
 
 ## 주요 사양
@@ -66,6 +66,12 @@ MCU 핀 배정은 [핀 배정표](docs/handoff/pinmap.md) 에 있습니다. 그 
 
 왼쪽은 디지털과 조작부, 오른쪽은 아날로그입니다. 위쪽 네모 테두리는 전원부 실드 캔 자리이며, 첫 보드에는 달지 않습니다.
 
+## 배선
+
+<img src="docs/images/layers.png" width="760" alt="네 층의 배선과 동박. L1 부품과 신호, L2 GND, L3 전원 영역, L4 신호 일부">
+
+GND 는 디지털과 아날로그로 나누지 않고 L2 한 면을 같이 씁니다. 선 폭과 층별 쓰임은 [결정과 이유](docs/changes.md) 의 '배선'에 있습니다.
+
 ## 폴더
 
 | 위치 | 내용 |
@@ -74,7 +80,7 @@ MCU 핀 배정은 [핀 배정표](docs/handoff/pinmap.md) 에 있습니다. 그 
 | [`docs/STATUS.md`](docs/STATUS.md) | 진행 상태, 남은 일 |
 | [`docs/changes.md`](docs/changes.md) | 설계 결정과 이유, JLCPCB 기준 대조 |
 | [`docs/handoff`](docs/handoff/design.md) | 처음 기획·설계 문서 |
-| [`tools/easyeda`](tools/easyeda/README.md) | 회로도·배치 생성, 검사 스크립트 |
+| [`tools/easyeda`](tools/easyeda/README.md) | 회로도·배치·배선 생성, 검사 스크립트 |
 
 블록도는 `python3 docs/images/gen_images.py` 로 다시 만듭니다.
 
