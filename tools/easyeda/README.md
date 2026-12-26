@@ -47,4 +47,5 @@
 - `logo.json` : 바람 로고 윤곽(baram-ecat-h6e 에서 복사). 자리와 크기는 `place.py` 의 `LOGO`.
 - `shield_mask.js` : 실드 캔 납땜 띠의 솔더마스크를 연다(처음 한 번).
 - `view3d.js` : 3D 보기를 `build/PCB_3D.png`(비스듬히), `PCB_3D_top.png`(위에서) 로 저장. `hide.js` : 부품 번호 숨기기. `parts.js` : 좌표 읽기만.
+- `stackup.py <.epcb2>` : 물리 적층을 JLC04161H-7628 4층으로 바꾼다. 층 수를 4로 바꿔도 적층은 2층으로 남아 3D 아랫면이 이상하게 보이고, 적층을 저장하는 API 는 동작하지 않아 파일을 고친다. EasyEDA 에서 먼저 저장하고 실행하면 열린 창이 바로 다시 읽는다.
 - `model3d.js` : 라이브러리에 3D 모델이 없는 U5, U6 에 같은 HVSSOP-8 모델을 넣는다(회로도와 PCB). 두 부품을 다시 만들면 한 번 더 실행한다.
